@@ -35,12 +35,12 @@ export default function ReferencesSection() {
 
       <div className="container mx-auto px-6 mb-14">
         <RevealText className="text-center">
-          <p className="section-label mb-3">Güvenilir Kuruluşlar Tercih Ediyor</p>
+          <p className="section-label mb-3">Türkiye'nin Köklü Kurumları Bizi Seçti</p>
           <h2
             className="text-3xl font-bold"
             style={{ fontFamily: 'Cormorant Garamond, serif', color: '#F7F7F7' }}
           >
-            Referans <span className="text-gradient-gold">Firmalarımız</span>
+            Güveni <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Kazandık, Koruduk.</span>
           </h2>
         </RevealText>
       </div>

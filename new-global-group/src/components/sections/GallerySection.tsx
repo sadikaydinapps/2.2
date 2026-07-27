@@ -94,15 +94,15 @@ export default function GallerySection() {
         {/* Header */}
         <div className="text-center mb-12">
           <RevealText>
-            <SectionLabel className="justify-center mb-6">Görsel Galeri</SectionLabel>
+            <SectionLabel className="justify-center mb-6">Sahnelerin Arkası</SectionLabel>
           </RevealText>
           <RevealText delay={0.1}>
             <h2
-              className="text-5xl lg:text-6xl font-bold mb-6"
+              className="text-5xl lg:text-6xl font-bold mb-4"
               style={{ fontFamily: 'Cormorant Garamond, serif', color: '#F7F7F7' }}
             >
-              Sahadan{' '}
-              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Görüntüler</span>
+              Operasyon<br />
+              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Konuşur.</span>
             </h2>
           </RevealText>
 

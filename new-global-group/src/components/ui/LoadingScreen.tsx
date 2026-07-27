@@ -131,6 +131,12 @@ export default function LoadingScreen() {
               >
                 GROUP
               </p>
+              <p
+                className="text-xs mt-3 tracking-wider"
+                style={{ color: 'rgba(158,167,179,0.5)', fontFamily: 'Inter, sans-serif', letterSpacing: '0.15em' }}
+              >
+                Kurumsal Operasyonlarda Yeni Standart
+              </p>
             </div>
           </motion.div>
 

@@ -66,22 +66,20 @@ export default function TechSection() {
         {/* Header */}
         <div className="text-center mb-16">
           <RevealText>
-            <SectionLabel className="justify-center mb-6">Altyapımız</SectionLabel>
+            <SectionLabel className="justify-center mb-6">Dijital Operasyon Altyapımız</SectionLabel>
           </RevealText>
           <RevealText delay={0.1}>
             <h2
-              className="text-5xl lg:text-6xl font-bold mb-6"
+              className="text-5xl lg:text-6xl font-bold mb-4"
               style={{ fontFamily: 'Cormorant Garamond, serif', color: '#F7F7F7' }}
             >
-              Teknoloji{' '}
-              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Altyapısı</span>
+              Rakiplerimiz Bizi<br />
+              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Takip Ediyor.</span>
             </h2>
           </RevealText>
           <RevealText delay={0.2}>
-            <p className="text-base max-w-2xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
-              Yapay zeka, IoT ve büyük veri teknolojileriyle sektörü dönüştürüyoruz.
-              Rakiplerimizden 5 yıl önde olan dijital altyapımız ile operasyonlarınız
-              daha akıllı, daha güvenli ve daha verimli.
+            <p className="text-base max-w-xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
+              AI, IoT ve büyük veri altyapımız operasyonlarınıza görünürlük, verime de öngörü katar. Reaktif değil, proaktif yönetim — verinin gücüyle.
             </p>
           </RevealText>
         </div>

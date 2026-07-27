@@ -85,21 +85,20 @@ export default function TeamSection() {
         {/* Header */}
         <div className="text-center mb-16">
           <RevealText>
-            <SectionLabel className="justify-center mb-6">Liderlik Kadromuz</SectionLabel>
+            <SectionLabel className="justify-center mb-6">Arkasında İnsan Olan Bir Şirket</SectionLabel>
           </RevealText>
           <RevealText delay={0.1}>
             <h2
-              className="text-5xl lg:text-6xl font-bold mb-6"
+              className="text-5xl lg:text-6xl font-bold mb-4"
               style={{ fontFamily: 'Cormorant Garamond, serif', color: '#F7F7F7' }}
             >
-              Deneyimli{' '}
-              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Ekibimiz</span>
+              Kararları Verenler,<br />
+              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Sonuca Sahip Çıkar.</span>
             </h2>
           </RevealText>
           <RevealText delay={0.2}>
-            <p className="text-base max-w-2xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
-              Toplamda 100 yılı aşkın sektör deneyimine sahip liderlik kadromuz,
-              kurumunuzu en üst performans düzeyinde yönetiyor.
+            <p className="text-base max-w-xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
+              100+ yıllık birleşik deneyim. Her C-seviye liderimiz, yönettiği alanda bizzat sahada çalışmıştır. Masadan değil, operasyonun içinden geliyor.
             </p>
           </RevealText>
         </div>

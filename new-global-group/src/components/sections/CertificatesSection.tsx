@@ -112,21 +112,20 @@ export default function CertificatesSection() {
         {/* Header */}
         <div className="text-center mb-16">
           <RevealText>
-            <SectionLabel className="justify-center mb-6">Akreditasyon & Belgelendirme</SectionLabel>
+            <SectionLabel className="justify-center mb-6">Bağımsız Denetimle Kanıtlanmış Kalite</SectionLabel>
           </RevealText>
           <RevealText delay={0.1}>
             <h2
-              className="text-5xl lg:text-6xl font-bold mb-6"
+              className="text-5xl lg:text-6xl font-bold mb-4"
               style={{ fontFamily: 'Cormorant Garamond, serif', color: '#F7F7F7' }}
             >
-              Uluslararası{' '}
-              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Sertifikalarımız</span>
+              Söylemiyoruz,<br />
+              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Belgeliyoruz.</span>
             </h2>
           </RevealText>
           <RevealText delay={0.2}>
-            <p className="text-base max-w-2xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
-              Dünya standartlarında bağımsız denetim kuruluşları tarafından onaylanmış
-              sertifikalarımızla kalitemizi belgeliyoruz.
+            <p className="text-base max-w-xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
+              ISO sertifikalarımız, kendi beyanımız değil — Bureau Veritas, TÜV SÜD ve Lloyd&apos;s Register&apos;ın yıllık bağımsız denetim kararıdır.
             </p>
           </RevealText>
         </div>

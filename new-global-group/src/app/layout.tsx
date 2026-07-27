@@ -7,11 +7,11 @@ import LoadingScreen from "@/components/ui/LoadingScreen";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.newglobalgroup.com"),
   title: {
-    default: "New Global Group | Kurumsal Güvenlik, Temizlik & Tesis Yönetimi",
+    default: "New Global Group | Kurumsal Operasyonlarda Yeni Standart",
     template: "%s | New Global Group",
   },
   description:
-    "New Global Group, Türkiye'nin lider kurumsal hizmet sağlayıcısıdır. Profesyonel güvenlik, temizlik, personel tedarik, tesis yönetimi, kurumsal danışmanlık ve teknoloji çözümleri sunuyoruz. Holdingler, fabrikalar, AVM'ler ve büyük kurumsal yapılar için premium hizmet.",
+    "Türkiye'nin 47 ilinde, 500+ kurumsal müşteriye güvenlik, temizlik, personel tedariki ve tesis yönetimi hizmetleri sunuyoruz. ISO 9001 sertifikalı, 12.000 uzman personel, %98 sözleşme yenileme oranı. Holding, fabrika, AVM ve hastaneler için entegre kurumsal çözümler.",
   keywords: [
     "kurumsal güvenlik hizmetleri",
     "profesyonel temizlik hizmetleri",
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     url: "https://www.newglobalgroup.com",
-    title: "New Global Group | Kurumsal Güvenlik, Temizlik & Tesis Yönetimi",
+    title: "New Global Group | Kurumsal Operasyonlarda Yeni Standart",
     description:
-      "Türkiye'nin lider kurumsal hizmet sağlayıcısı. Profesyonel güvenlik, temizlik, personel tedarik ve tesis yönetimi.",
+      "500+ kurum, 47 il, 12.000 uzman personel. Güvenlik, temizlik, tesis yönetimi ve teknoloji çözümlerinde sektör standardını biz belirledik.",
     siteName: "New Global Group",
     images: [
       {
@@ -56,9 +56,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "New Global Group | Kurumsal Güvenlik, Temizlik & Tesis Yönetimi",
+    title: "New Global Group | Kurumsal Operasyonlarda Yeni Standart",
     description:
-      "Türkiye'nin lider kurumsal hizmet sağlayıcısı. Profesyonel güvenlik, temizlik, personel tedarik ve tesis yönetimi.",
+      "500+ kurum, 47 il, 12.000 uzman personel. Güvenlik, temizlik, tesis yönetimi ve teknoloji çözümlerinde sektör standardını biz belirledik.",
     images: ["/og-image.jpg"],
   },
   robots: {

@@ -84,21 +84,20 @@ export default function SectorsSection() {
         {/* Header */}
         <div className="text-center mb-16">
           <RevealText>
-            <SectionLabel className="justify-center mb-6">Hedef Kitlemiz</SectionLabel>
+            <SectionLabel className="justify-center mb-6">Sektöre Özel Uzmanlık</SectionLabel>
           </RevealText>
           <RevealText delay={0.1}>
             <h2
-              className="text-5xl lg:text-6xl font-bold mb-6"
+              className="text-5xl lg:text-6xl font-bold mb-4"
               style={{ fontFamily: 'Cormorant Garamond, serif', color: '#F7F7F7' }}
             >
-              Çalıştığımız{' '}
-              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Sektörler</span>
+              Her Sektörün Dili<br />
+              <span className="text-gradient-gold" style={{ fontStyle: 'italic' }}>Farklıdır.</span>
             </h2>
           </RevealText>
           <RevealText delay={0.2}>
-            <p className="text-base max-w-2xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
-              Her sektörün kendine özgü gereksinimlerini anlıyor, özelleştirilmiş çözümlerle
-              sektöre özel mükemmeliyeti sunuyoruz.
+            <p className="text-base max-w-xl mx-auto" style={{ color: '#9EA7B3', fontFamily: 'Inter, sans-serif' }}>
+              Hastane ile fabrika aynı protokolle yönetilmez. Her sektörün kritik gereksinimlerine ve risklerine özel hizmet modeli oluşturuyoruz.
             </p>
           </RevealText>
         </div>
